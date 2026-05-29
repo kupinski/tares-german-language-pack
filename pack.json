@@ -1,0 +1,68 @@
+{
+  "id": "de",
+  "displayName": "German",
+  "nativeName": "Deutsch",
+  "localeIdentifier": "de",
+  "wordLength": 5,
+  "maxGuesses": 6,
+  "isRightToLeft": false,
+  "supportedScripts": [
+    "Latn"
+  ],
+  "keyboard": {
+    "rows": [
+      "qwertzuiop",
+      "asdfghjkl",
+      "yxcvbnm"
+    ],
+    "popupKeys": {
+      "a": "aä",
+      "o": "oö",
+      "s": "sß",
+      "u": "uü"
+    },
+    "enterKeyWidth": 1.5,
+    "deleteKeyWidth": 1.5
+  },
+  "commonnessFallback": {
+    "letterScores": {
+      "a": 0.7804,
+      "b": 0.2321,
+      "c": 0.2106,
+      "d": 0.2365,
+      "e": 1.0,
+      "f": 0.1466,
+      "g": 0.2228,
+      "h": 0.2961,
+      "i": 0.5054,
+      "j": 0.0485,
+      "k": 0.2289,
+      "l": 0.4667,
+      "m": 0.2681,
+      "n": 0.5099,
+      "o": 0.4421,
+      "p": 0.1845,
+      "q": 0.0102,
+      "r": 0.5824,
+      "s": 0.5831,
+      "t": 0.479,
+      "u": 0.2901,
+      "v": 0.0732,
+      "w": 0.0913,
+      "x": 0.0266,
+      "y": 0.1094,
+      "z": 0.0875,
+      "ä": 0.0374,
+      "ö": 0.0355,
+      "ü": 0.0385
+    },
+    "rareLetters": [
+      "q",
+      "x",
+      "ö",
+      "ä",
+      "ü"
+    ],
+    "unknownLetterScore": 0.2
+  }
+}
